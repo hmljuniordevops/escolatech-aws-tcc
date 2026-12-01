@@ -1,0 +1,1 @@
+# escolatech-aws-tcc

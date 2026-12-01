@@ -1,0 +1,9 @@
+*.pem
+*.ppk
+*.key
+.env
+*.tfvars
+*credentials*
+.terraform/
+*.tfstate
+*.tfstate.*
